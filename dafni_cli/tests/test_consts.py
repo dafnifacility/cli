@@ -29,7 +29,7 @@ class TestConsts(TestCase):
             SEARCH_AND_DISCOVERY_API_URL,
             "https://snd.secure.dafni.rl.ac.uk",
         )
-        self.assertEqual(KEYCLOAK_API_URL, "https://keycloak.secure.dafni.rl.ac.uk")
+        self.assertEqual(KEYCLOAK_API_URL, "https://facility.secure.dafni.rl.ac.uk/keycloak")
         self.assertEqual(
             LOGIN_API_ENDPOINT,
             f"{KEYCLOAK_API_URL}/realms/Production/protocol/openid-connect/token/",
