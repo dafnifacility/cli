@@ -31,7 +31,7 @@ class TestConsts(TestCase):
         )
         self.assertEqual(
             KEYCLOAK_API_URL,
-            "https://facility.secure.dafni.rl.ac.uk/keycloak"
+            "https://facility.secure.dafni.rl.ac.uk/keycloak",
         )
         self.assertEqual(
             LOGIN_API_ENDPOINT,
